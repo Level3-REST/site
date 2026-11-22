@@ -20,11 +20,29 @@ The Action profile presents the required `profile` and `allow` headers.
 
 ![](action/discovery.svg){: .center-image}
 
+<details>
+<summary><b>🤖 Click to view AI-readable Diagram Source (PlantUML)</b></summary>
+
+```plantuml
+{% include_relative action/discovery.puml %}
+```
+
+</details>
+
 ### Trigger Action
 
 Clients trigger an Action by `POST`ing to it. The resource responds with `303 See Other` and the `location` header points to the state that was changed by the triggered action. The resource returns a `403 Forbidden` status if the action cannot be completed because the business state will not accept it.
 
 ![](action/trigger.svg){: .center-image}
+
+<details>
+<summary><b>🤖 Click to view AI-readable Diagram Source (PlantUML)</b></summary>
+
+```plantuml
+{% include_relative action/trigger.puml %}
+```
+
+</details>
 
 # Mixins
 
